@@ -1,2 +1,5 @@
 # aws-automated-log-alerting-pipeline
 alert pipeline
+This is a pipeline for saying the message. 
+It shows that it starts from the IAM user then goes to application layer.
+In that application layer there is ec2 instance for server management and another is the dynamo DB to store the data.

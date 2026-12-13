@@ -5,3 +5,4 @@ It shows that it starts from the IAM user then goes to application layer.
 In that application layer there is ec2 instance for server management and another is the dynamo DB to store the data.
 The first layer is the application layer that is used to make use of iam layer which is the second one that has lambda in it in the use to console that adds an image in the load to gather the lambda with cloud watch
 it require different processes 
+that has different processes to make

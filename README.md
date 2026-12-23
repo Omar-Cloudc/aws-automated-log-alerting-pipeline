@@ -6,4 +6,4 @@ In that application layer there is ec2 instance for server management and anothe
 The first layer is the application layer that is used to make use of iam layer which is the second one that has lambda in it in the use to console that adds an image in the load to gather the lambda with cloud watch
 it require different processes 
 that has different processes to make
-to a way that makes the another layer that layer neeeds the isloted space to maintain the layers that by layer there with in the application layer
+to a way that makes the another layer that layer neeeds the isloted space to maintain the layers that by layer there with in the application layer to make on a with its need
